@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks | To-Do App</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <p class="tag">PRODUCTIVITY APP</p>
+            <h1>My Tasks<span>.</span></h1>
+            <p class="subtitle">Stay organized. Get things done.</p>
+        </header>
+
+        <section class="todo-card">
+
+            <form id="form">
+                <input
+                    type="text"
+                    id="text"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                    maxlength="150"
+                    aria-label="Enter a new task"
+                >
+
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+            </form>
+
+            <div class="task-toolbar">
+
+                <div class="filters">
+                    <button type="button" class="filter active" data-filter="all">
+                        All
+                    </button>
+
+                    <button type="button" class="filter" data-filter="active">
+                        Active
+                    </button>
+
+                    <button type="button" class="filter" data-filter="done">
+                        Done
+                    </button>
+                </div>
+
+                <button type="button" id="clearCompleted" class="clear-btn">
+                    Clear completed
+                </button>
+
+            </div>
+
+            <ul id="list" class="task-list"></ul>
+
+            <footer class="task-footer">
+                <p id="count">0 tasks left</p>
+                <p>Keep moving forward!</p>
+            </footer>
+
+        </section>
+
+        <p class="bottom-text">
+            Built with HTML, CSS & JavaScript
+        </p>
+
+    </main>
+
+</body>
+</html>
